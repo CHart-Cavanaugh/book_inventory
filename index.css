@@ -103,10 +103,10 @@ tr[class="to-read"] span[class="status"],
 tr[class="in-progress"] span[class="status"],
 tr[class="read"] span[class="status"] {
 
+  align-items: center;
   border-radius: 50px;
   display: flex;
   justify-content: center;
-  align-items: center;
 
 }
 
@@ -114,26 +114,26 @@ tr[class="read"] span[class="status"] {
 
 tr[class="to-read"] span[class="status"] {
 
-  border: 1px solid black;
   background-image: linear-gradient(var(--gradient-direction),
       red,
       white);
+  border: 1px solid black;
 
 }
 
 tr[class="in-progress"] span[class="status"] {
 
-  border: 1px solid black;
   background-image: linear-gradient(var(--gradient-direction),
       orange,
       white);
+  border: 1px solid black;
 
 }
 
 tr[class="read"] span[class="status"] {
 
-  border: 1px solid black;
   background-image: var(--read-status-bg);
+  border: 1px solid black;
 
 }
 
@@ -142,22 +142,22 @@ tr[class="read"] span[class="status"] {
 span[class="status"],
 span[class^="rate"] {
 
-  width: 100%;
+  /* background: silver; */
   height: 1.5rem;
   padding: 0rem;
-  /* background: silver; */
+  width: 100%;
 
 }
 
 span[class^="rate"]>span {
 
-  border: 1px solid black;
-  border-radius: 10px;
-  width: 1rem;
-  height: 1rem;
   background-color: white;
+  border-radius: 10px;
+  border: 1px solid black;
+  height: 1rem;
   margin: .25rem;
   text-align: left;
+  width: 1rem;
 
 }
 
